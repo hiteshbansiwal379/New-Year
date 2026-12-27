@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1b102b"><title>For You, With Love ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="back-glow glow1"></div><div class="back-glow glow2"></div><div id="hearts"></div>
+<header class="site-header">
+  <a class="brand" href="#" data-page="home">♡ <span>FOR YOU, WITH LOVE</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="nav">
+    <button class="nav-link active" data-page="home">Home</button>
+    <button class="nav-link" data-page="about">About Us</button>
+    <button class="nav-link" data-page="photos">Our Photos</button>
+    <button class="nav-link" data-page="reasons">Love</button>
+    <button class="nav-link" data-page="letter">Letter</button>
+    <button class="nav-link" data-page="surprise">Surprise</button>
+  </nav>
+</header>
+<main>
+<section class="page active" id="home">
+  <div class="home-hero">
+    <div class="hero-stars">✧　·　♡　·　✦　·　♡　·　✧</div>
+    <div class="hero-label">A NEW YEAR SURPRISE • MADE WITH LOVE</div>
+    <p class="hero-small">To the person who makes ordinary days feel special</p>
+    <h1>Happy New Year<br><span id="boyfriendName">My Favourite Person</span><i> ♡</i></h1>
+    <p class="hero-description">Ek naya saal, ek nayi beginning, naye dreams aur dher saari wishes. Is baar main tumhe sirf ek message nahi, balki ek chhoti si website gift kar rahi hoon — jisme har page par tumhare liye kuch special hai.</p>
+    <button class="main-btn" data-go="about">Come, explore your surprise <b>→</b></button>
+    <div class="hero-bottom-note">SCROLL THROUGH OUR LITTLE UNIVERSE <span>↓</span></div>
+    <div class="hero-heart">♡</div>
+  </div>
+  <div class="home-welcome">
+    <div class="welcome-copy"><span class="eyebrow">A SMALL GIFT, A BIG WISH</span><h2>This little website has<br><em>a lot to tell you.</em></h2>
+      <p>Har menu ke peeche ek chhota sa message hai. Kuch words, kuch memories, kuch reasons to smile — sab tumhare liye. I hope jab tum ise dekho, tumhare face par ek cute si smile aa jaaye.</p>
+      <button class="text-btn" data-go="photos">Visit the memory gallery →</button>
+    </div>
+    <div class="welcome-art"><div class="art-ring"></div><div class="art-heart">♡</div><span>made just for you</span></div>
+  </div>
+  <div class="home-quote">“Some people make a year brighter just by being part of it.”</div>
+</section>
+
+<section class="page" id="about">
+  <div class="page-heading"><span class="eyebrow">CHAPTER ONE • OUR LITTLE WORLD</span><h2>A little about <em>us</em> ♡</h2><p>Because some people deserve more than just a one-line wish.</p></div>
+  <div class="about-intro glass">
+    <div class="about-icon">☾</div>
+    <div><span class="eyebrow">DEAR MY FAVOURITE PERSON</span><h3>Not every special thing needs a big reason.</h3>
+    <p>Kabhi-kabhi kisi ka life mein hona hi ek achhi feeling de jaata hai. A simple conversation, random jokes, little updates, silly moments aur woh chhoti-chhoti baatein jo baad mein yaad aakar smile de jaati hain.</p></div>
+  </div>
+  <div class="about-columns">
+    <article class="story-card"><span>01 / THE LITTLE THINGS</span><h3>Everyday moments matter</h3><p>Life hamesha movies jaisi dramatic nahi hoti. Most beautiful memories normal days mein hi banti hain — ek achhi conversation, ek unexpected laugh, kisi ka pooch lena ki din kaisa tha. I hope tum apni life ke in little moments ko hamesha value karo, because they make our days meaningful.</p></article>
+    <article class="story-card"><span>02 / YOUR JOURNEY</span><h3>Keep becoming your best self</h3><p>Tumhare dreams, tumhari mehnat aur tumhari growth important hai. Har goal ek din mein achieve nahi hota, but every small step counts. I hope tum khud par trust rakho, naye experiences lo aur jab bhi tough days aayein, yaad rakho ki tumhare andar bahut potential hai.</p></article>
+    <article class="story-card"><span>03 / A NEW CHAPTER</span><h3>More memories to make</h3><p>Naya saal sirf calendar change hona nahi hai. It is another chance to learn, grow, laugh, explore and create moments worth remembering. Meri wish hai ki aane wale saal mein tumhe bahut saari opportunities milein, tumhare plans work out karein aur tum khush raho.</p></article>
+    <article class="story-card"><span>04 / A LITTLE THANK YOU</span><h3>Thank you for being you</h3><p>Thank you for the conversations, the smiles, the little efforts and all those moments that became memories. I hope tumhe pata ho ki tumhari presence appreciated hai. This page is just a small way of saying: you are special, and I wish beautiful things for you.</p></article>
+  </div>
+  <div class="about-footer">Here's to kindness, growth, laughter and lovely memories. ♡</div>
+</section>
+
+<section class="page" id="photos">
+  <div class="page-heading"><span class="eyebrow">CHAPTER TWO • OUR PHOTO DIARY</span><h2>little pieces of <em>happiness.</em></h2><p>Add favourite photos and turn this page into your own memory gallery.</p></div>
+  <div class="photo-grid">
+    <label class="photo-card photo1"><img id="p1" src="8.jpeg" alt="Memory 1"><span>01 · A favourite moment</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p1"></label>
+    <label class="photo-card"><img id="p2" src="3.jpeg" alt="Memory 2"><span>02 · A happy day</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p2"></label>
+    <label class="photo-card"><img id="p3" src="1.jpeg" alt="Memory 3"><span>03 · Just us</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p3"></label>
+    <label class="photo-card"><img id="p4" src="4.jpeg" alt="Memory 4"><span>04 · A sweet memory</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p4"></label>
+    <label class="photo-card"><img id="p5" src="5.jpeg" alt="Memory 5"><span>05 · Little joys</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p5"></label>
+    <label class="photo-card"><img id="p6" src="6.jpeg" alt="Memory 6"><span>06 · Golden moments</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p6"></label>
+    <label class="photo-card"><img id="p7" src="7.jpeg" alt="Memory 7"><span>07 · A beautiful view</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p7"></label>
+    <label class="photo-card"><img id="p8" src="2.jpeg" alt="Memory 8"><span>08 · A day to remember</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p8"></label>
+    <label class="photo-card"><img id="p9" src="9.jpeg" alt="Memory 9"><span>09 · More smiles</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p9"></label>
+    <label class="photo-card"><img id="p10" src="10.jpeg" alt="Memory 10"><span>10 · Forever favourite</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p10"></label>
+    <label class="photo-card"><img id="p11" src="11.jpeg" alt="Memory 11"><span>11 ·My favourite One</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p11"></label>
+    <label class="photo-card"><img id="p12" src="12.jpeg" alt="Memory 12"><span>12 · Only Us</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p12"></label>
+    <label class="photo-card"><img id="p13" src="13.jpeg" alt="Memory 13"><span>13 · A New journey</span><small>＋ Add your photo</small><input type="file" accept="image/*" data-target="p13"></label>
+  </div>
+  <p class="photo-note">Tap any photo tile to preview your own picture. For the photos to appear for him through the shared website link, add the actual image files to the website folder and update their image paths in index.html.</p>
+</section>
+
+<section class="page" id="reasons">
+  <div class="page-heading"><span class="eyebrow">CHAPTER THREE • A LITTLE APPRECIATION</span><h2>reasons you're <em>so special.</em></h2><p>little reminders for someone who deserves to feel appreciated.</p></div>
+  <div class="reasons-list">
+    <article><b>01</b><div><h3>Your smile makes moments brighter.</h3><p>Never underestimate the happiness a genuine smile can bring. I hope you always have reasons to smile.</p></div><span>♡</span></article>
+    <article><b>02</b><div><h3>Your dreams deserve to be chased.</h3><p>I admire that you have your own goals and a path you're working towards. Keep going, one step at a time.</p></div><span>✧</span></article>
+    <article><b>03</b><div><h3>Your little efforts matter.</h3><p>It's often the smallest thoughtful things that stay in someone's heart. Never stop being thoughtful.</p></div><span>♡</span></article>
+    <article><b>04</b><div><h3>You bring your own kind of happiness.</h3><p>Your presence can make an ordinary conversation feel like a moment worth remembering.</p></div><span>☾</span></article>
+    <article><b>05</b><div><h3>You are allowed to grow at your own pace.</h3><p>You don't need to have everything figured out. Every little step forward is still progress.</p></div><span>✦</span></article>
+    <article><b>06</b><div><h3>Your kindness is worth celebrating.</h3><p>The way you treat people and the care you show can make a bigger difference than you know.</p></div><span>♡</span></article>
+    <article><b>07</b><div><h3>You make memories feel special.</h3><p>Sometimes it's not where you are or what you're doing — it's the people and the moment that matter.</p></div><span>✧</span></article>
+    <article><b>08</b><div><h3>You deserve good things.</h3><p>May opportunities find you, may your hard work pay off, and may life surprise you in lovely ways.</p></div><span>♡</span></article>
+    <article><b>09</b><div><h3>You have your own unique magic.</h3><p>Never feel you need to be someone else. Your individuality is something to be proud of.</p></div><span>☼</span></article>
+    <article><b>10</b><div><h3>Simply because you're you.</h3><p>No big explanation needed. You matter, you are appreciated, and I wish you a year full of happiness.</p></div><span>💗</span></article>
+  </div>
+  <div class="reason-ending">If you ever forget how amazing your journey can be, come back and read these again. ♡</div>
+</section>
+
+<section class="page" id="letter">
+  <div class="page-heading"><span class="eyebrow">CHAPTER FOUR • WORDS FROM MY HEART</span><h2>A letter just <em>for you.</em> 💌</h2><p>Take your time reading this one.</p></div>
+  <div class="letter-shell">
+    <div class="letter-heading">♡ &nbsp; A NEW YEAR LETTER &nbsp; ♡</div>
+    <article class="letter-paper">
+      <p class="dear">Dear my favourite person,</p>
+      <p>Sabse pehle, Happy New Year! 💗 Main chahti thi ki is baar tumhe wish karne ka tareeka thoda different ho. Sirf ek simple message bhejne ke bajaye, maine socha tumhare liye ek chhoti si website banaun — jisme meri taraf se kuch words, wishes, memories aur surprises ho.</p>
+      <p>Ek naya saal shuru ho raha hai, aur main dil se wish karti hoon ki ye year tumhare liye bahut achha ho. Tumhare jo bhi dreams hain, tum unke kareeb jao. Tumhari mehnat ko achhe results milein, tumhe naye opportunities milen, aur tumhare paas har din muskurane ki koi na koi wajah ho.</p>
+      <p>I hope you always believe in yourself. Kabhi-kabhi life thodi confusing ho sakti hai, plans waise work out nahi karte jaise hum sochte hain, aur kuch din bas difficult hote hain. But please remember, slow progress is still progress. Apne aap ko time dena, apni achievements celebrate karna aur apni happiness ka bhi dhyan rakhna.</p>
+      <p>Thank you for being a part of my days. Thank you for the conversations, the laughs, the random little moments and the memories that make me smile. Har special moment grand nahi hota — kabhi ek chhoti si baat bhi poore din ko better bana deti hai. I hope hum aage bhi aise hi bahut saare beautiful moments create karein.</p>
+      <p>Main ye nahi keh sakti ki har din perfect hoga, but I do wish ki hum hamesha ek dusre ko samajhne, respect karne, support karne aur grow karne ki koshish karein. May we celebrate each other's wins, learn from the tough days, and never stop appreciating the little things.</p>
+      <p>Is naye saal mein main tumhare liye good health, peace, confidence, success, lots of laughter aur countless happy memories wish karti hoon. Jo cheezein tumhare dil ke close hain, woh tumhe milen. Jo goals tumne set kiye hain, unhe achieve karne ki strength mile. Aur sabse important, tum khud par proud feel karo.</p>
+      <p>One more thing — kabhi bhi apni worth ko ek bad day, ek mistake ya kisi difficult moment se measure mat karna. You are always learning, becoming better and writing your own story. Keep shining in your own way.</p>
+      <p>Thank you for opening this little website and reading my long message. I hope it made you smile even a little. This is just a small gift, but every word here is written with lots of warmth and good wishes for you.</p>
+      <p class="signoff">Happy New Year once again!<br><span>With lots of love and best wishes,</span><br><strong>Your favourite person ♡</strong></p>
+    </article>
+  </div>
+</section>
+
+<section class="page" id="surprise">
+  <div class="surprise-page">
+    <div class="eyebrow">CHAPTER FIVE • ONE LAST LITTLE GIFT</div>
+    <h2>One more thing… <em>just for you.</em></h2>
+    <p class="surprise-intro">Tumne ab tak saare pages dekhe. Ab last surprise open karo. 💗</p>
+    <button class="gift-box" id="giftBtn" aria-expanded="false"><span class="gift-emoji">🎁</span><b>Tap to open your gift</b><small>A little message is waiting inside</small></button>
+    <div class="gift-message" id="giftMessage" hidden>
+      <div class="gift-sparkle">✧ ♡ ✧</div><h3>My New Year wish for you</h3>
+      <p>May your days be filled with peace, your efforts turn into achievements, your heart stay hopeful, and your life be full of beautiful surprises. Keep smiling, keep growing, and never stop believing in yourself.</p>
+      <strong>Happy New Year! ♡</strong>
+    </div>
+    <div class="final-wish"><span>✦</span><p>A new year. A fresh page. So many lovely possibilities.</p><span>♡</span></div>
+    <button class="main-btn" id="fireworksBtn">Celebrate this new beginning ✨</button>
+    <p class="ending-note">This little universe was made to remind you that you are appreciated. Have the most wonderful year ahead. 💗</p>
+  </div>
+  <canvas id="fireworks"></canvas>
+</section>
+</main>
+<footer>CREATED WITH LOVE &nbsp; ♡ &nbsp; A LITTLE NEW YEAR GIFT</footer>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
